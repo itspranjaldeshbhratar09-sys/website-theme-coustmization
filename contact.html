@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theme Studio | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Theme Customization Studio</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="studio.html">Live Studio</a></li>
+        <li><a href="presets.html">Preset Themes</a></li>
+        <li><a href="typography.html">Typography & Colors</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Submit Custom Theme Feedback</h2>
+    <section class="card" style="max-width:600px; margin: 1.5rem auto;">
+      <form id="feedbackForm" novalidate>
+        <div class="form-group">
+          <label for="userName">Full Name:</label>
+          <input type="text" id="userName" placeholder="Enter your name">
+          <div class="error-msg" id="nameError"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="userEmail">Email Address:</label>
+          <input type="email" id="userEmail" placeholder="Enter your email">
+          <div class="error-msg" id="emailError"></div>
+        </div>
+
+        <div class="form-group">
+          <label for="themeType">Preferred Theme Style:</label>
+          <select id="themeType">
+            <option value="Minimalist">Minimalist Light</option>
+            <option value="DarkMode">Dark Mode</option>
+            <option value="Colorful">Vibrant / Colorful</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Suggestions / Comments:</label>
+          <textarea id="message" rows="4" placeholder="Write your feedback..."></textarea>
+          <div class="error-msg" id="msgError"></div>
+        </div>
+
+        <button type="submit" class="btn">Submit Feedback</button>
+        <p id="formSuccess" style="color: green; font-weight: bold; margin-top: 1rem;"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created by Pranjal Deshbhratar (BTTC2601100) | MITS Gwalior</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
