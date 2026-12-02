@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<themes>
+  <theme id="1">
+    <name>Midnight Ocean</name>
+    <background>#0f172a</background>
+    <text>#f8fafc</text>
+    <font>Arial, sans-serif</font>
+  </theme>
+  <theme id="2">
+    <name>Warm Sepia</name>
+    <background>#fef3c7</background>
+    <text>#78350f</text>
+    <font>Georgia, serif</font>
+  </theme>
+  <theme id="3">
+    <name>Mint Forest</name>
+    <background>#ecfdf5</background>
+    <text>#064e3b</text>
+    <font>Verdana, sans-serif</font>
+  </theme>
+</themes>
