@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theme Studio | Presets</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Theme Customization Studio</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="studio.html">Live Studio</a></li>
+        <li><a href="presets.html" class="active">Preset Themes</a></li>
+        <li><a href="typography.html">Typography & Colors</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Curated Theme Presets (XML Powered)</h2>
+    <p>Click any preset below to preview its theme colors immediately on this page, or view the raw XML data structure.</p>
+
+    <div class="flex-container" id="presetContainer">
+      <article class="card" style="background:#0f172a; color:#f8fafc;">
+        <h3>Midnight Ocean</h3>
+        <p>Background: #0f172a | Text: #f8fafc</p>
+        <button class="btn" onclick="applyPageTheme('#0f172a', '#f8fafc')">Apply Theme</button>
+      </article>
+
+      <article class="card" style="background:#fef3c7; color:#78350f;">
+        <h3>Warm Sepia</h3>
+        <p>Background: #fef3c7 | Text: #78350f</p>
+        <button class="btn" onclick="applyPageTheme('#fef3c7', '#78350f')">Apply Theme</button>
+      </article>
+
+      <article class="card" style="background:#ecfdf5; color:#064e3b;">
+        <h3>Mint Forest</h3>
+        <p>Background: #ecfdf5 | Text: #064e3b</p>
+        <button class="btn" onclick="applyPageTheme('#ecfdf5', '#064e3b')">Apply Theme</button>
+      </article>
+    </div>
+
+    <section class="card" style="margin-top:2rem;">
+      <h3>Structured XML Data (`themes.xml`)</h3>
+      <p>Below is the well-formed XML file structure used for storing theme configurations:</p>
+      <pre style="background:#1e293b; color:#38bdf8; padding:1rem; overflow-x:auto; margin-top:0.8rem; border-radius:5px;">
+&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;themes&gt;
+  &lt;theme id="1"&gt;
+    &lt;name&gt;Midnight Ocean&lt;/name&gt;
+    &lt;background&gt;#0f172a&lt;/background&gt;
+    &lt;text&gt;#f8fafc&lt;/text&gt;
+    &lt;font&gt;Arial&lt;/font&gt;
+  &lt;/theme&gt;
+  &lt;theme id="2"&gt;
+    &lt;name&gt;Warm Sepia&lt;/name&gt;
+    &lt;background&gt;#fef3c7&lt;/background&gt;
+    &lt;text&gt;#78350f&lt;/text&gt;
+    &lt;font&gt;Georgia&lt;/font&gt;
+  &lt;/theme&gt;
+&lt;/themes&gt;
+      </pre>
+    </section>
+  </main>
+
+  <footer>
+    <p>Created by Pranjal Deshbhratar (BTTC2601100) | MITS Gwalior</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
