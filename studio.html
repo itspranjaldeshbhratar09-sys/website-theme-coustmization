@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theme Studio | Live Editor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Theme Customization Studio</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="studio.html" class="active">Live Studio</a></li>
+        <li><a href="presets.html">Preset Themes</a></li>
+        <li><a href="typography.html">Typography & Colors</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Interactive Theme Customizer</h2>
+    <div class="flex-container">
+      <!-- Controls Panel -->
+      <aside class="controls-panel">
+        <h3>Customize Styles</h3>
+        
+        <label for="bgColor">Background Color:</label>
+        <input type="color" id="bgColor" value="#ffffff">
+
+        <label for="textColor">Text Color:</label>
+        <input type="color" id="textColor" value="#111111">
+
+        <label for="fontFamily">Font Family:</label>
+        <select id="fontFamily">
+          <option value="Arial, sans-serif">Arial (Sans-Serif)</option>
+          <option value="'Georgia', serif">Georgia (Serif)</option>
+          <option value="'Courier New', monospace">Courier New (Monospace)</option>
+          <option value="'Verdana', sans-serif">Verdana</option>
+        </select>
+
+        <label for="fontSize">Font Size (<span id="fontSizeVal">16</span>px):</label>
+        <input type="range" id="fontSize" min="12" max="26" value="16">
+
+        <label for="borderRadius">Card Border Radius (<span id="radiusVal">8</span>px):</label>
+        <input type="range" id="borderRadius" min="0" max="30" value="8">
+
+        <button class="btn" id="darkModeBtn" type="button">Toggle Dark Preset</button>
+        <button class="btn" id="resetBtn" type="button" style="background:#64748b;">Reset</button>
+      </aside>
+
+      <!-- Live Preview Box -->
+      <section class="preview-box" id="previewBox">
+        <h2 id="previewHeading">Sample Website Layout</h2>
+        <p id="previewText">
+          Welcome to your live theme preview! Change colors, fonts, or border radius from the left panel to see real-time DOM updates on this layout.
+        </p>
+        <br>
+        <ul>
+          <li>Clean semantic HTML5 structure</li>
+          <li>Responsive Flexbox containers</li>
+          <li>Real-time CSS property injection</li>
+        </ul>
+        <br>
+        <button class="btn" type="button">Sample Action Button</button>
+        <p id="cssOutput" style="margin-top: 1.5rem; font-size: 0.85rem; opacity: 0.8;"></p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>Created by Pranjal Deshbhratar (BTTC2601100) | MITS Gwalior</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
